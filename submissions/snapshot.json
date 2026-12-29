@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-29T10:19:37Z",
+  "generated_at": "2026-12-29T10:31:13Z",
   "installation_id": "2c53104c-70b6-44fa-ade9-8e6e881e8827",
   "integrity_flags": [],
-  "log_head_hash": "8ddf83e9a6a88718088aa670641316c459faf1ec815d4cbac1cc1c80e2220d28",
-  "log_head_seq": 13,
-  "previous_commit": "4ecd3ec43685bc130cff83a7ae60ace4ece79958",
-  "previous_snapshot_hash": "461caf291b1b939534bca1dca3acd2e7512cda89f6245a4fe90b843232d219eb",
-  "sealed_count": 0,
-  "sealed_head_sha256": null,
-  "snapshot_id": "ae31b0e2-b38e-451d-9430-dd8f55a4589c",
+  "log_head_hash": "31ba54a40ccea233371814d5674dda788873675bd5c7aaa272390a486cfec008",
+  "log_head_seq": 33,
+  "previous_commit": "0ddca6f25cd5879eb5dd9025a08ce47a817d9b40",
+  "previous_snapshot_hash": "40297a573c31874e2350428b173bcc0810964c77fa0438a0cbafa5e0c7e3578f",
+  "sealed_count": 1,
+  "sealed_head_sha256": "4d14eb56299369fe53ec042dbe4a1196505f10321e662b3333896d0fb1944e1e",
+  "snapshot_id": "38bad485-83ee-4841-b965-af3d7d4e2f0e",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -23,6 +23,14 @@
       {
         "earned_at": "2026-12-29T10:19:35Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-29T10:21:39Z",
+        "id": "first_mastery"
+      },
+      {
+        "earned_at": "2026-12-29T10:31:11Z",
+        "id": "module_complete"
       }
     ],
     "modules": [
@@ -135,7 +143,7 @@
           },
           {
             "activity_id": "d1-setup-check",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 5,
               "score": 5
@@ -163,7 +171,10 @@
         ],
         "activities_passed": 10,
         "activities_total": 17,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 10000,
+          "score": 7666
+        },
         "module_id": "d01-first-program"
       },
       {
@@ -2973,7 +2984,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 50
+    "xp_total": 65
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
